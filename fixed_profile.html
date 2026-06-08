@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>@ Dexstiny</title>
+    <meta name="description" content="Dexstiny | caogiabao.com | dexsty_iudhen" />
+    <meta name="author" content="@ Kyle" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="robots" content="index, follow" />
+    <meta name="description" content="Kyle - This is a simple, beautiful, and eye-catching profile page.">
+    <link rel="canonical" href="https://piozrxx.sbs" />
+    <meta property="og:title" content="@ Dexstiny" />
+    <meta property="og:description" content="Dexstiny | caogiabao.com | dexsty_iudhen" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://caogiabao.com" />
+    <meta property="og:image" content="https://cdn.discordapp.com/avatars/1105058130246770758/94523a1bad3cbba9bd5ecacd2671b4f9.png?size=512" />
+    <meta property="og:image:width" content="720" />
+    <meta property="og:image:height" content="527" />
+    <meta property="og:site_name" content="@ Dexstiny" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="@ Dexstiny" />
+    <meta name="twitter:description" content="Dexstiny | caogiabao.com | dexsty_iudhen" />
+    <meta name="twitter:image" content="https://cdn.discordapp.com/avatars/1105058130246770758/94523a1bad3cbba9bd5ecacd2671b4f9.png?size=512" />
+    <link rel="icon" href="https://cdn.discordapp.com/avatars/1105058130246770758/94523a1bad3cbba9bd5ecacd2671b4f9.png?size=128" type="image/png" />
+    <link rel="shortcut icon" href="https://cdn.discordapp.com/avatars/1105058130246770758/94523a1bad3cbba9bd5ecacd2671b4f9.png?size=128" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600;700&family=Geist+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJaA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9d/6tD7WE1F8Gk5QTxFuHw+KKsMQRTNw3BI+fBgM6EFuLZT8E98V/HV9RiGqAO7kRF0OKgSBQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" integrity="sha512-wB9UcS5BDPkWFnYUEPPaA5Ou1HMlVEBGJSSFmhSrwQbPHbMdqCPgd3C8K2j0tFHHXNzJJHFG0PajJwX1MaVOA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+* { cursor: url('https://feorev.github.io/Themes/Discord/FVUI/assets/Cursor.cur'), auto !important; }
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+:root {
+    --f-serif: 'Cormorant Garamond', Georgia, serif;
+    --f-sans: 'Outfit', sans-serif;
+    --f-mono: 'Geist Mono', monospace;
+    --w: rgba(255,255,255,0.88);
+    --wm: rgba(255,255,255,0.42);
+    --wd: rgba(255,255,255,0.2);
+    --wdd: rgba(255,255,255,0.1);
+    --bg-image: none;
+}
+::selection { background:rgba(255,255,255,0.15); color:#fff; }
+html { scroll-behavior:smooth; }
+body { background:#080a09; color:var(--w); font-family:var(--f-sans); overflow-x:hidden; }
+
+#bg {
+    position:fixed; inset:0; z-index:0;
+    background:
+        radial-gradient(ellipse 80% 60% at 50% -10%, rgba(30,45,60,0.8) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 85% 110%, rgba(20,30,50,0.6) 0%, transparent 55%),
+        linear-gradient(180deg, #0b0f13 0%, #080a09 55%, #060809 100%);
+}
+
+#bg-media {
+    position:absolute; inset:0; width:100%; height:100%;
+    object-fit:cover; object-position:center;
+    opacity:0; transition:opacity 1.4s ease;
+    pointer-events:none;
+}
+#bg-media.loaded { opacity:1; }
+
+#bg::after {
+    content:''; position:absolute; inset:0; z-index:1;
+    background: linear-gradient(180deg, rgba(6,8,10,.38) 0%, rgba(6,8,10,.18) 35%, rgba(6,8,10,.48) 68%, rgba(6,8,10,.88) 100%);
+}
+
+#bg::before {
+    content:''; position:absolute; inset:0; z-index:2;
+    background-image: radial-gradient(rgba(255,255,255,.022) 1px, transparent 1px);
+    background-size:28px 28px;
+}
+
+canvas { position:fixed; inset:0; pointer-events:none; z-index:9990; }
+audio { display:none; }
+
+section {
+    position:relative; z-index:10;
+    min-height:100vh;
+    display:flex; flex-direction:column;
+    align-items:center; justify-content:center;
+    padding:60px 24px;
+}
+
+#hero { gap:18px; }
+
+.hero-av { position:relative; width:148px; height:148px; }
+.hero-av-ring {
+    width:148px; height:148px; border-radius:50%;
+    padding:2px;
+    background:conic-gradient(rgba(255,255,255,.45) 0deg, rgba(255,255,255,.05) 90deg, rgba(255,255,255,.3) 180deg, rgba(255,255,255,.05) 270deg, rgba(255,255,255,.45) 360deg);
+}
+@keyframes ring-spin { to{transform:rotate(360deg);} }
+.hero-av-ring img {
+    width:144px; height:144px; border-radius:50%; object-fit:cover; display:block;
+    border:2px solid rgba(8,10,9,.8);
+    transition:transform .5s cubic-bezier(.34,1.56,.64,1);
+    background: #1a1e22;
+}
+.hero-av:hover .hero-av-ring img { transform:scale(1.04); }
+.hero-av-dec {
+    position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%);
+    width:173px; height:173px;
+    pointer-events:none; z-index:2;
+    transition:transform .5s cubic-bezier(.34,1.56,.64,1);
+    border:none; outline:none; background:transparent;
+}
+.hero-av:hover .hero-av-dec { transform:translate(-50%,-50%) scale(1.06) rotate(8deg); }
+.hero-status {
+    display:none !important;
+}
+.hero-status-img {
+    display:none !important;
+}
+.s-on  { background:#4ade80; box-shadow:0 0 10px rgba(74,222,128,.55); }
+.s-id  { background:#fbbf24; box-shadow:0 0 10px rgba(251,191,36,.55); }
+.s-dnd { background:#f87171; box-shadow:0 0 10px rgba(248,113,113,.55); }
+.s-off { background:#374151; }
+.hero-status, .hero-status.s-on, .hero-status.s-id, .hero-status.s-dnd, .hero-status.s-off { display:none !important; }
+
+.hero-name {
+    font-family:var(--f-serif);
+    font-size:clamp(2.8rem,9vw,4.6rem);
+    font-weight:300; font-style:italic;
+    letter-spacing:-.02em; line-height:1;
+    color:rgba(255,255,255,.88);
+    text-shadow:0 2px 50px rgba(255,255,255,.06);
+    cursor:pointer!important; user-select:none;
+}
+.hero-name-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:center; }
+
+.clantag {
+    display:inline-flex; align-items:center; gap:5px;
+    padding:3px 9px;
+    background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.09);
+    border-radius:6px; font-size:.7rem; font-weight:500;
+    color:rgba(255,255,255,.3); letter-spacing:.04em; transition:all .2s;
+    font-family:var(--f-sans); position:relative; top:-3px;
+}
+.clantag:hover { background:rgba(255,255,255,.08); color:var(--w); }
+.cbadge { width:12px; height:12px; object-fit:contain; }
+
+.hero-badges { display:flex; gap:5px; justify-content:center; flex-wrap:wrap; }
+.badge-wrap { position:relative; display:inline-flex; }
+.badge { width:20px; height:20px; object-fit:contain; filter:drop-shadow(0 0 4px rgba(255,255,255,.1)); transition:transform .25s cubic-bezier(.34,1.56,.64,1),filter .2s; cursor:default; }
+.badge:hover { transform:scale(1.5) translateY(-4px); filter:drop-shadow(0 0 8px rgba(255,255,255,.5)); }
+.discord-badges { display:flex; flex-wrap:wrap; gap:5px; margin-top:4px; }
+.discord-badges:empty { display:none; }
+.ic-name-row { display:flex; align-items:center; gap:6px; flex-wrap:wrap; min-width:0; margin-bottom:1px; }
+.ic-name-row .ic-name { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.add-btn {
+    display:inline-flex; align-items:center; justify-content:center;
+    width:22px; height:22px; border-radius:5px; flex-shrink:0;
+    background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2);
+    color:var(--w); transition:all .25s cubic-bezier(.34,1.56,.64,1); text-decoration:none;
+}
+.add-btn:hover { background:rgba(255,255,255,.2); color:#fff; transform:scale(1.15); border-color:rgba(255,255,255,.3); }
+.add-btn i { font-size: 10px; }
+.dbadge-wrap { position:relative; display:inline-flex; }
+.dbadge { width:20px; height:20px; object-fit:contain; filter:drop-shadow(0 0 3px rgba(255,255,255,.08)); transition:transform .25s cubic-bezier(.34,1.56,.64,1),filter .2s; cursor:default; }
+.dbadge:hover { transform:scale(1.5) translateY(-4px); filter:drop-shadow(0 0 8px rgba(255,255,255,.45)); }
+.dbadge-tip { position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(-50%) translateY(4px); background:rgba(6,8,7,.96); border:1px solid rgba(255,255,255,.1); border-radius:8px; padding:5px 10px; font-size:.64rem; font-weight:500; color:#fff; white-space:nowrap; pointer-events:none; opacity:0; transition:opacity .18s,transform .18s; z-index:50; backdrop-filter:blur(12px); }
+.dbadge-tip::after { content:''; position:absolute; top:100%; left:50%; transform:translateX(-50%); border:5px solid transparent; border-top-color:rgba(255,255,255,.1); }
+.dbadge-wrap:hover .dbadge-tip { opacity:1; transform:translateX(-50%) translateY(0); }
+.dbadge-tip-label { font-size:.64rem; font-weight:700; color:#fff; white-space:nowrap; }
+.dbadge-tip-desc { font-size:.6rem; color:var(--wm); white-space:nowrap; margin-top:2px; }
+
+.hero-socials { display:flex; gap:18px; justify-content:center; }
+.slink { color:var(--wd); text-decoration:none; transition:color .2s,transform .2s; display:flex; align-items:center; }
+.slink:hover { color:rgba(255,255,255,.75); transform:translateY(-3px); }
+.slink svg { width:17px; height:17px; fill:currentColor; }
+
+.scroll-hint {
+    position:absolute; bottom:46px; left:50%; transform:translateX(-50%);
+    display:flex; flex-direction:column; align-items:center; gap:5px;
+    color:var(--wm); font-size:.6rem; letter-spacing:4px; text-transform:uppercase;
+    font-family:var(--f-mono); pointer-events:none;
+    animation:scroll-hint 2.5s ease-in-out infinite;
+    transition: opacity 0.4s ease;
+}
+.scroll-hint.hidden { opacity: 0 !important; animation: none !important; }
+@keyframes scroll-hint { 0%,100%{opacity:.5;transform:translateX(-50%) translateY(0)} 50%{opacity:1;transform:translateX(-50%) translateY(5px)} }
+.scroll-hint svg { width:12px; height:12px; fill:currentColor; }
+
+#about {
+    align-items:center;
+    padding:80px 24px 100px;
+    justify-content:center;
+    min-height:100vh;
+}
+.about-inner {
+    max-width:760px; width:100%;
+    display:flex; flex-direction:column;
+    gap:36px; align-items:center; text-align:center;
+}
+
+.about-row {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows: auto auto;
+    gap:18px; width:100%;
+}
+@media (max-width:720px) { .about-row { grid-template-columns:1fr; } }
+.about-row.solo { grid-template-columns:1fr; }
+#guild-card { grid-column: 2; grid-row: 1 / -1; align-self: stretch; }
+@media (max-width:720px) { #guild-card { grid-column: 1; grid-row: auto !important; order: 99; } }
+
+.info-card {
+    display:flex; align-items:center; gap:14px;
+    padding:12px 16px;
+    background:rgba(255,255,255,.035);
+    border:1px solid rgba(255,255,255,.07);
+    border-radius:14px;
+    backdrop-filter:blur(10px);
+    transition:background .2s, border-color .2s;
+    min-width:0;
+}
+.info-card:hover { background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.12); }
+.info-card-top { display:contents; }
+
+.ic-av { position:relative; flex-shrink:0; width:72px; height:72px; }
+.ic-av img.ic-av-img {
+    width:72px; height:72px; border-radius:50%; object-fit:cover;
+    display:block; background:#1a1e22;
+    filter:drop-shadow(0 2px 8px rgba(0,0,0,.4));
+}
+.ic-av-dec {
+    position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%);
+    width:88px; height:88px;
+    pointer-events:none; z-index:2;
+    border:none; outline:none; background:transparent;
+}
+.ic-dot {
+    display:none !important;
+}
+.ic-dot-img {
+    position:absolute; bottom:1px; right:1px;
+    width:14px; height:14px; object-fit:contain;
+    z-index:3;
+    filter: drop-shadow(0 0 2px rgba(255,255,255,0.2));
+}
+.ic-info { flex:1; min-width:0; text-align:left; display:flex; flex-direction:column; justify-content:center; min-height:72px; gap:2px; }
+.ic-label { font-family:var(--f-mono); font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; color:var(--wd); margin-bottom:1px; line-height:1; flex-shrink:0; }
+.ic-name { font-size:.95rem; font-weight:600; color:rgba(255,255,255,.92); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.25; }
+.ic-sub { font-size:.72rem; color:var(--wm); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.1; flex-shrink:0; }
+.ic-sub:empty { display:none; } 
+
+.ic-clan {
+    display:inline-flex; align-items:center; gap:4px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:7px;
+    padding:2px 7px;
+    font-family:var(--f-mono);
+    font-size:.66rem;
+    color:rgba(255,255,255,.7);
+    vertical-align:middle;
+    margin-left:6px;
+}
+.ic-clan img { width:13px; height:13px; object-fit:contain; border-radius:3px; }
+
+.acts-grid { display:flex; flex-direction:column; gap:14px; align-items:center; width:100%; height: 72px; overflow:hidden; position: relative; }
+.acts-grid::-webkit-scrollbar { display: none; }
+.acard {
+    display:flex; gap:14px; align-items:center;
+    background:none !important; border:none !important;
+    box-shadow:none !important; backdrop-filter:none !important;
+    padding:0 !important; border-radius:0 !important;
+    flex: 0 0 72px; height: 72px; max-width:100%; width:100%;
+    transition: opacity .3s ease, transform .3s ease;
+}
+.acts-dots { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; margin-top: 0; }
+.act-dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,0.2); transition: background 0.3s; cursor: pointer; }
+.act-dot.active { background: rgba(255,255,255,0.8); }
+.act-nav { width: 20px; height: 20px; background: transparent; border: none; color: rgba(255,255,255,0.4); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all .2s; flex-shrink: 0; margin: 3px 0; }
+.act-nav:hover { color: #fff; }
+.act-nav svg { width: 10px; height: 10px; fill: currentColor; }
+.acard.act-hidden { opacity: 0; position: absolute; pointer-events: none; }
+.acard.act-visible { opacity: 1; position: relative; pointer-events: auto; }
+.acard:hover { transform:translateY(-2px); }
+
+.ac-av { position:relative; flex-shrink:0; width:72px; height:72px; }
+.ac-av img { width:72px; height:72px; border-radius:14px; object-fit:cover; display:block; background:rgba(255,255,255,.05); }
+.ac-info { flex:1; min-width:0; text-align:left; display:flex; flex-direction:column; justify-content:center; gap:2px; }
+.ac-label { font-family:var(--f-mono); font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; color:var(--wd); line-height:1; }
+.ac-name { font-size:.9rem; font-weight:600; color:#fff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.2; }
+.ac-state { font-size:.72rem; color:var(--wm); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.1; }
+
+#guild-card {
+    background:rgba(255,255,255,.035);
+    border:1px solid rgba(255,255,255,.07);
+    border-radius:18px;
+    padding:24px;
+    display:flex; flex-direction:column; gap:20px;
+    backdrop-filter:blur(10px);
+    transition:background .2s, border-color .2s;
+    text-align:left;
+}
+#guild-card:hover { background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.12); }
+.g-top { display:flex; align-items:center; gap:16px; }
+.g-av { width:64px; height:64px; border-radius:18px; object-fit:cover; }
+.g-info { flex:1; min-width:0; }
+.g-label { font-family:var(--f-mono); font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; color:var(--wd); margin-bottom:4px; }
+.g-name { font-size:1.15rem; font-weight:600; color:#fff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.g-stats { display:flex; gap:18px; margin-top:4px; }
+.g-stat { display:flex; align-items:center; gap:6px; font-size:.72rem; color:var(--wm); }
+.g-dot { width:7px; height:7px; border-radius:50%; }
+.g-dot.online { background:#4ade80; box-shadow:0 0 8px rgba(74,222,128,.4); }
+.g-dot.total { background:rgba(255,255,255,.3); }
+.g-join {
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    width:100%; padding:12px;
+    background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.1);
+    border-radius:12px; color:#fff; text-decoration:none;
+    font-size:.85rem; font-weight:500; transition:all .2s;
+}
+.g-join:hover { background:rgba(255,255,255,.15); transform:translateY(-2px); }
+
+.bottom-bar {
+    position:fixed; bottom:0; left:0; width:100%;
+    padding:20px 24px;
+    display:flex; align-items:center; justify-content:space-between;
+    z-index:100;
+    pointer-events:none;
+}
+.b-left, .b-right { pointer-events:auto; display:flex; align-items:center; gap:20px; }
+
+#clock { font-family:var(--f-mono); font-size:.75rem; letter-spacing:2px; color:var(--wm); }
+
+.player {
+    display:flex; align-items:center; gap:16px;
+    padding:8px 16px 8px 8px;
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:12px;
+    backdrop-filter:blur(12px);
+    width:280px;
+}
+.p-thumb { width:44px; height:44px; border-radius:8px; object-fit:cover; transition:transform .3s; }
+.p-thumb.spin { animation:thumb-spin 8s linear infinite; }
+@keyframes thumb-spin { to{transform:rotate(360deg);} }
+.p-info { flex:1; min-width:0; }
+.p-title { font-size:.78rem; font-weight:600; color:#fff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-bottom:4px; }
+.p-controls { display:flex; align-items:center; gap:12px; }
+.p-btn { background:none; border:none; color:var(--wm); cursor:pointer; padding:2px; transition:color .2s,transform .2s; display:flex; align-items:center; justify-content:center; }
+.p-btn:hover { color:#fff; transform:scale(1.1); }
+.p-btn svg { width:15px; height:15px; fill:currentColor; }
+#play svg { width:18px; height:18px; }
+
+.p-meta { display:flex; flex-direction:column; gap:6px; flex:1; }
+.p-time { display:flex; justify-content:space-between; font-family:var(--f-mono); font-size:.6rem; color:var(--wd); }
+.p-bar { height:3px; background:rgba(255,255,255,.08); border-radius:2px; cursor:pointer; position:relative; }
+.p-fill { position:absolute; left:0; top:0; height:100%; background:rgba(255,255,255,.55); border-radius:2px; width:0%; transition:width .1s linear; }
+
+.vol-wrap { display:flex; align-items:center; gap:8px; }
+.vol-wrap svg { width:13px; height:13px; fill:var(--wd); }
+input[type=range] { -webkit-appearance:none; width:60px; height:3px; background:rgba(255,255,255,.08); border-radius:2px; cursor:pointer; }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:8px; height:8px; border-radius:50%; background:#fff; cursor:pointer; border:none; }
+
+#overlay {
+    position:fixed; inset:0; z-index:9999;
+    background:#080a09;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    transition:opacity .8s ease, visibility .8s;
+}
+#overlay.hidden { opacity:0; visibility:hidden; pointer-events:none !important; }
+.ov-logo { width:80px; height:80px; margin-bottom:24px; filter:drop-shadow(0 0 20px rgba(255,255,255,.15)); }
+.ov-text { font-family:var(--f-serif); font-size:1.8rem; font-style:italic; color:var(--w); margin-bottom:8px; }
+.ov-hint { font-family:var(--f-mono); font-size:.65rem; letter-spacing:4px; text-transform:uppercase; color:var(--wm); }
+
+#toast {
+    position:fixed; top:32px; left:50%; transform:translateX(-50%) translateY(-20px);
+    padding:10px 20px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.15);
+    border-radius:12px; backdrop-filter:blur(12px); color:#fff; font-size:.75rem;
+    opacity:0; visibility:hidden; transition:all .4s cubic-bezier(.34,1.56,.64,1); z-index:10000;
+}
+#toast.show { opacity:1; visibility:visible; transform:translateX(-50%) translateY(0); }
+
+.viz { display:flex; align-items:flex-end; gap:2px; height:14px; }
+.v-bar { width:2px; background:rgba(255,255,255,.4); border-radius:1px; animation:viz 1s ease-in-out infinite; }
+.v-bar:nth-child(2) { animation-delay:.2s; }
+.v-bar:nth-child(3) { animation-delay:.4s; }
+.v-bar:nth-child(4) { animation-delay:.1s; }
+@keyframes viz { 0%,100%{height:4px} 50%{height:14px} }
+.viz.paused .v-bar { animation:none; height:4px; opacity:.3; }
+
+@media (max-width:900px) {
+    .bottom-bar { flex-direction:column-reverse; gap:20px; padding-bottom:30px; }
+    .player { width:100%; max-width:320px; }
+}
+@media (max-width:480px) {
+    .hero-av { width:120px; height:120px; }
+    .hero-av-ring { width:120px; height:120px; }
+    .hero-av-ring img { width:116px; height:116px; }
+    .hero-av-dec { width:140px; height:140px; }
+    .info-card { padding:10px 14px; }
+    .ic-av { width:60px; height:60px; }
+    .ic-av img.ic-av-img { width:60px; height:60px; }
+    .ic-av-dec { width:74px; height:74px; }
+}
+
+.noise-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.05;
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAMAAAAp4XiDAAAAUVBMVEWFhYWDg4N3d3dtbW17e3t1dXWBgYGHh4d5eXlzc3Oeli7teleVlZWQkJCLi4ubm5unp6ejo6Oeli7teleVlZWQkJCLi4ucnJynp6ejo6MAAACQkJBl/qekAAAAG3RSTlNAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEAvEOwtAAAFVklEQVR4XpsXsG9mYGBkYuZh5sNkZMUQ4gAA');
+    background-repeat: repeat;
+    animation: noiseAnim 0.2s steps(10) infinite;
+}
+
+@keyframes noiseAnim {
+    0% { background-position: 0 0; }
+    10% { background-position: -5% -5%; }
+    20% { background-position: -10% 5%; }
+    30% { background-position: 5% -10%; }
+    40% { background-position: -5% 15%; }
+    50% { background-position: -10% 5%; }
+    60% { background-position: 15% 0; }
+    70% { background-position: 0 10%; }
+    80% { background-position: -15% 15%; }
+    90% { background-position: 10% 5%; }
+    100% { background-position: 5% 0; }
+}
+
+    </style>
+</head>
+<body>
+
+    <div id="bg">
+        <video id="bg-media" loop muted playsinline class="loaded"></video>
+    </div>
+    
+    <canvas id="cc"></canvas>
+    <audio id="audio" loop></audio>
+
+    <div id="overlay">
+        <img src="https://cdn.discordapp.com/avatars/1105058130246770758/94523a1bad3cbba9bd5ecacd2671b4f9.png?size=256" alt="logo" class="ov-logo" id="ov-logo">
+        <div class="ov-text">@ Dexstiny</div>
+        <div class="ov-hint" id="ov-hint">loading assets...</div>
+    </div>
+
+    <div id="toast">copied to clipboard</div>
+
+    <section id="hero">
+        <div class="hero-av" id="hero-av">
+            <div class="hero-av-ring">
+                <img src="https://cdn.discordapp.com/avatars/1105058130246770758/94523a1bad3cbba9bd5ecacd2671b4f9.png?size=256" alt="avatar" id="avatar">
+            </div>
+            <img src="" alt="decoration" class="hero-av-dec" id="avdec" style="display:none">
+            <div class="hero-status" id="status"></div>
+            <img src="" alt="status" class="hero-status-img" id="status-img" style="display:none">
+        </div>
+
+        <div class="hero-name-row">
+            <h1 class="hero-name" id="uname" data-username="dexsty_iudhen">@ Dexstiny</h1>
+        </div>
+
+        <div class="hero-socials" id="socials">
+            <!-- Socials will be injected here -->
+        </div>
+
+        <div class="scroll-hint">
+            <span>scroll</span>
+            <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-inner">
+            <div class="about-row" id="about-row">
+                <div class="info-card" id="discord-card" style="display:none">
+                    <div class="ic-av">
+                        <img src="https://cdn.discordapp.com/avatars/1105058130246770758/94523a1bad3cbba9bd5ecacd2671b4f9.png?size=256" alt="avatar" class="ic-av-img" id="pr-av">
+                        <img src="" alt="decoration" class="ic-av-dec" id="pr-avdec" style="display:none">
+                        <div class="ic-dot" id="pr-dot"></div>
+                        <img src="" alt="status" class="ic-dot-img" id="pr-dot-img" style="display:none">
+                    </div>
+                    <div class="ic-info">
+                        <div class="ic-label">Discord Profile</div>
+                        <div class="ic-name-row">
+                            <span class="ic-name" id="pr-name">Dexstiny</span>
+                            <div class="ic-clan" id="pr-clan" style="display:none">
+                                <img src="" alt="badge" id="pr-clan-badge" style="display:none">
+                                <span id="pr-clan-tag"></span>
+                            </div>
+                        </div>
+                        <div class="ic-sub" id="pr-state">offline</div>
+                        <div class="discord-badges" id="discord-badges"></div>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="ic-info" style="text-align:center; min-height:auto;">
+                        <div class="ic-label">Biography</div>
+                        <div class="ic-name" id="bio" style="font-family:var(--f-serif); font-style:italic; font-weight:400; font-size:1.1rem; white-space:normal; overflow:visible; line-height:1.4;"></div>
+                    </div>
+                </div>
+
+                <div class="info-card" id="guild-card" style="display:none">
+                    <div class="g-top">
+                        <img src="" alt="icon" class="g-av" id="guild-icon">
+                        <div class="g-info">
+                            <div class="g-label">Featured Server</div>
+                            <div class="g-name" id="guild-name">—</div>
+                            <div class="g-stats">
+                                <div class="g-stat"><div class="g-dot online"></div><span id="guild-online">0</span> online</div>
+                                <div class="g-stat"><div class="g-dot total"></div><span id="guild-members">0</span> members</div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" target="_blank" class="g-join" id="guild-join">
+                        <span>Join Community</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="info-card" style="width:100%; max-width:400px;">
+                <div class="acts-grid" id="acts">
+                    <!-- Activities will be injected here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bottom-bar">
+        <div class="b-left">
+            <div id="clock">00:00:00</div>
+        </div>
+        <div class="b-right">
+            <div class="player">
+                <img src="" alt="cover" class="p-thumb" id="thumb">
+                <div class="p-info">
+                    <div class="p-title" id="atitle">No Track</div>
+                    <div class="p-meta">
+                        <div class="p-bar" id="pbar"><div class="p-fill" id="pfill"></div></div>
+                        <div class="p-controls">
+                            <button class="p-btn" id="prev"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>
+                            <button class="p-btn" id="play"></button>
+                            <button class="p-btn" id="next"><svg viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>
+                            <div class="p-time"><span id="cur">0:00</span><span>/</span><span id="tot">0:00</span></div>
+                            <div class="viz paused" id="viz"><div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="vol-wrap" style="display:none">
+                    <input type="range" id="vol" min="0" max="1" step="0.01" value="0.5">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+// ==========================================
+// CẤU HÌNH NGƯỜI DÙNG & GHI ĐÈ
+// ==========================================
+let USER_ID = "1105058130246770758";
+let BACKGROUND_URL = "";
+let BACKGROUND_BLUR = 0;
+let AVATAR_OVERRIDE = "https://cdn.discordapp.com/avatars/1105058130246770758/94523a1bad3cbba9bd5ecacd2671b4f9.png?size=512"; 
+let AVATAR_DEC_OVERRIDE = "";
+let NAME_OVERRIDE = "Dexstiny";   
+let CUSTOM_SOCIALS = [];
+let CUSTOM_BIOS = ['i miss u, i miss our dream, i miss our memories', 'how can i stop missing u'];
+// ==========================================
+
+// CANVAS LOGIC
+const cc=document.getElementById('cc'),ctx2=cc.getContext('2d');
+cc.width=innerWidth;cc.height=innerHeight;
+addEventListener('resize',()=>{cc.width=innerWidth;cc.height=innerHeight;});
+const pts=[];
+class P{constructor(x,y){this.x=x;this.y=y;this.vx=(Math.random()-.5)*.7;this.vy=(Math.random()-.5)*.7;this.l=1;this.sz=Math.random()*1.6+.3;}up(){this.x+=this.vx;this.y+=this.vy;this.l-=.024;this.sz=Math.max(0,this.sz-.015);}dr(){ctx2.globalAlpha=this.l*.3;ctx2.fillStyle='#fff';ctx2.beginPath();ctx2.arc(this.x,this.y,this.sz,0,Math.PI*2);ctx2.fill();}}
+document.addEventListener('mousemove',e=>{if(pts.length<80)pts.push(new P(e.clientX,e.clientY));});
+(function L(){requestAnimationFrame(L);ctx2.clearRect(0,0,cc.width,cc.height);ctx2.globalAlpha=1;for(let i=pts.length-1;i>=0;i--){pts[i].up();pts[i].dr();if(pts[i].l<=0)pts.splice(i,1);}})();
+
+// CLOCK LOGIC
+function updClock(){const el=document.getElementById('clock');if(!el)return;const p={};new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).formatToParts(new Date()).forEach(x=>{p[x.type]=x.value;});el.textContent=(p.hour||'00')+':'+(p.minute||'00')+':'+(p.second||'00');}
+updClock();setInterval(updClock,1000);
+
+// TITLE ANIMATION
+let tt='@bio';let ti=0,td=false;
+function animT(){document.title=td?tt.substring(0,ti--):tt.substring(0,++ti);if(!td&&ti===tt.length){td=true;setTimeout(animT,2200);return;}if(td&&ti===0){td=false;setTimeout(animT,600);return;}setTimeout(animT,340);}
+animT();
+
+// MUSIC PLAYER LOGIC
+const audio=document.getElementById('audio');
+const MD='/visual/media/music/background/';
+const MI='/visual/media/music/image/';
+const DC='/visual/media/music/image/01.jpg';
+let pl=[
+    {src:MD+'01.mp3', title:'Nguoi Tinh Mua Dong', cover:MI+'01.jpg'},
+    {src:MD+'02.mp3', title:'Co Le Anh', cover:MI+'02.jpg'},
+    {src:MD+'03.mp3', title:'Anh Muon Nhin Thay Em', cover:MI+'03.jpg'},
+];
+let ci=0;
+let isMusicRandom=false;
+function fmt(s){if(isNaN(s)||!isFinite(s))return'0:00';return`${Math.floor(s/60)}:${Math.floor(s%60).toString().padStart(2,'0')}`;}
+function setSpin(on){const t=document.getElementById('thumb'),v=document.getElementById('viz');on?(t.classList.add('spin'),v.classList.remove('paused')):(t.classList.remove('spin'),v.classList.add('paused'));}
+const pSVG=`<svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>`;
+const rSVG=`<svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M8 5v14l11-7z"/></svg>`;
+function syncPlayUI(){
+    const playBtn=document.getElementById('play');
+    if(audio.paused){playBtn.innerHTML=rSVG;setSpin(false);}
+    else{playBtn.innerHTML=pSVG;setSpin(true);}
+}
+function tryPlay(){
+    const p=audio.play();
+    if(p&&typeof p.then==='function'){
+        p.then(syncPlayUI).catch(err=>{console.warn('audio.play failed:',err);syncPlayUI();});
+    }else{syncPlayUI();}
+}
+function loadTrack(i,ap){
+    const t=pl[i];
+    audio.src=t.src;
+    document.getElementById('atitle').textContent=t.title;
+    document.getElementById('thumb').src=t.cover||DC;
+    document.getElementById('cur').textContent='0:00';
+    document.getElementById('tot').textContent='0:00';
+    document.getElementById('pfill').style.width='0%';
+    if(ap)tryPlay();
+}
+function pNext(){ci=isMusicRandom?Math.floor(Math.random()*pl.length):(ci+1)%pl.length;loadTrack(ci,true);}
+function pPrev(){ci=isMusicRandom?Math.floor(Math.random()*pl.length):(ci-1+pl.length)%pl.length;loadTrack(ci,true);}
+loadTrack(ci,false);
+document.getElementById('play').addEventListener('click',()=>{
+    if(audio.paused)tryPlay();
+    else audio.pause();
+});
+audio.addEventListener('play',syncPlayUI);
+audio.addEventListener('pause',syncPlayUI);
+audio.addEventListener('error',e=>{console.warn('audio error',audio.error&&audio.error.code,audio.src);syncPlayUI();});
+audio.addEventListener('ended',pNext);
+audio.addEventListener('timeupdate',()=>{document.getElementById('pfill').style.width=((audio.currentTime/audio.duration)||0)*100+'%';document.getElementById('cur').textContent=fmt(audio.currentTime);});
+audio.addEventListener('loadedmetadata',()=>{document.getElementById('tot').textContent=fmt(audio.duration);});
+document.getElementById('pbar').addEventListener('click',e=>{const r=document.getElementById('pbar').getBoundingClientRect();audio.currentTime=((e.clientX-r.left)/r.width)*audio.duration;});
+// Kéo thanh nhạc (drag seek)
+(function(){
+    const pbar=document.getElementById('pbar');
+    let dragging=false;
+    function seek(e){
+        const r=pbar.getBoundingClientRect();
+        const x=Math.max(0,Math.min(e.clientX-r.left,r.width));
+        const pct=x/r.width;
+        if(audio.duration&&isFinite(audio.duration)){audio.currentTime=pct*audio.duration;}
+        document.getElementById('pfill').style.width=(pct*100)+'%';
+    }
+    pbar.addEventListener('mousedown',function(e){dragging=true;seek(e);});
+    document.addEventListener('mousemove',function(e){if(dragging)seek(e);});
+    document.addEventListener('mouseup',function(){dragging=false;});
+    pbar.addEventListener('touchstart',function(e){dragging=true;seek(e.touches[0]);},{passive:true});
+    document.addEventListener('touchmove',function(e){if(dragging)seek(e.touches[0]);},{passive:true});
+    document.addEventListener('touchend',function(){dragging=false;});
+})();
+document.getElementById('prev').addEventListener('click',pPrev);
+document.getElementById('next').addEventListener('click',pNext);
+const vs=document.getElementById('vol');
+audio.volume=parseFloat(vs.value);
+function uvf(){const p=vs.value*100;vs.style.background=`linear-gradient(to right,rgba(255,255,255,.55) ${p}%,rgba(255,255,255,.08) ${p}%)`;}
+uvf();vs.addEventListener('input',()=>{audio.volume=parseFloat(vs.value);uvf();});
+
+// UI HELPERS
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function showToast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2000);}
+
+// SOCIALS INJECTION
+function buildSocials(links){
+    const wrap=document.getElementById('socials');
+    wrap.innerHTML='';
+    if(!links || links.length===0) return;
+    links.forEach(s=>{
+        const a=document.createElement('a');
+        a.className='slink'; a.href=s.url; a.target='_blank';
+        if(s.icon){
+            if(s.icon.startsWith('<svg')){
+                a.innerHTML=s.icon;
+            }else{
+                let iconName = s.icon.toLowerCase();
+                if(!iconName.startsWith('fa-')){
+                    iconName = 'fa-brands fa-' + iconName;
+                }
+                a.innerHTML='<i class="' + iconName + '" style="font-size:17px"></i>';
+            }
+        }else{
+            a.innerHTML='<span style="font-size:.78rem;font-weight:600">'+esc((s.label||'?')[0].toUpperCase())+'</span>';
+        }
+        wrap.appendChild(a);
+    });
+}
+
+// API CALLS & UI UPDATE
+async function incViews(){try{const r=await fetch('/api/card/view',{method:'POST',headers:{'Content-Type':'application/json'}});if(r.ok){const d=await r.json();return d.views||0;}}catch{}return null;}
+function animCount(el,tgt){let c=0;const step=Math.ceil(tgt/60);const t=setInterval(()=>{c+=step;if(c>=tgt){el.textContent=tgt.toLocaleString();clearInterval(t);}else el.textContent=Math.floor(c).toLocaleString();},18);}
+
+async function fetchPresence(){
+    try{
+        const [presenceRes, viewCount] = await Promise.all([
+            fetch(`/api/presence/${USER_ID}`).then(r => r.json()).catch(() => ({error: true})),
+            incViews()
+        ]);
+        if(presenceRes && !presenceRes.error) await updateUI(presenceRes);
+        else {
+            // Fallback UI if presence API fails
+            document.getElementById('discord-card').style.display='flex';
+            checkAboutRow();
+        }
+        if(viewCount!==null) { 
+            const viewsEl = document.getElementById('views');
+            if(viewsEl) animCount(viewsEl, viewCount); 
+        }
+        fetchGuild();
+        try {
+            const cfgRes = await fetch('/api/config');
+            if (cfgRes.ok) { const cfg = await cfgRes.json(); applyStyleConfig(cfg.STYLE); }
+        } catch(e) {}
+    }catch(e){console.error(e);}
+    finally{
+        apiReady=true;
+        const hint=document.getElementById('ov-hint');
+        if(hint){ hint.textContent='[ click to start ]'; }
+        overlay.style.pointerEvents='auto';
+        overlay.style.cursor='pointer';
+        overlay.addEventListener('click', dismissOverlay, { once: true });
+    }
+}
+
+// GUILD CARD
+let GUILD_INVITE = '';
+async function fetchGuild() {
+    if (!GUILD_INVITE) { document.getElementById('guild-card').style.display='none'; checkAboutRow(); return; }
+    try {
+        const res = await fetch('/api/guild/' + encodeURIComponent(GUILD_INVITE));
+        const data = await res.json();
+        if (data.success && data.guild) {
+            const g = data.guild;
+            document.getElementById('guild-icon').src = g.icon || '';
+            document.getElementById('guild-name').textContent = g.name || '—';
+            document.getElementById('guild-online').textContent = g.online.toLocaleString();
+            document.getElementById('guild-members').textContent = g.members.toLocaleString();
+            document.getElementById('guild-join').href = 'https://discord.gg/' + g.invite_code;
+            document.getElementById('guild-card').style.display = 'flex';
+        } else {
+            document.getElementById('guild-card').style.display = 'none';
+        }
+    } catch(e) { console.warn('guild fetch error:', e); document.getElementById('guild-card').style.display='none'; }
+    checkAboutRow();
+}
+
+async function updateUI(p){
+    const avatarUrl = AVATAR_OVERRIDE || p.avatar || `https://cdn.discordapp.com/avatars/${USER_ID}/${p.avatar_hash}.png`;
+    document.getElementById('avatar').src = avatarUrl;
+    document.getElementById('pr-av').src = avatarUrl;
+    document.getElementById('ov-logo').src = avatarUrl;
+    
+    document.getElementById('discord-card').style.display='flex';
+    checkAboutRow();
+
+    function showDecWhenReady(el, url){
+        if(!el)return;
+        if(!url){ el.style.display='none'; return; }
+        el.style.display='none';
+        el.onload =function(){this.style.display='block';};
+        el.onerror=function(){this.style.display='none';};
+        el.src=url;
+    }
+    showDecWhenReady(document.getElementById('avdec'), AVATAR_DEC_OVERRIDE || p.avatar_decoration?.url);
+    showDecWhenReady(document.getElementById('pr-avdec'), p.avatar_decoration?.url);
+
+    const unEl=document.getElementById('uname');
+    const heroName=NAME_OVERRIDE||p.display_name||p.username||'User';
+    unEl.textContent=heroName;
+    unEl.dataset.username=p.username||'';
+    
+    document.getElementById('pr-name').textContent=p.display_name||p.username||heroName;
+
+    const clanTag=p.clan?.tag||p.clan_tag;
+    if(clanTag){
+        const clanEl=document.getElementById('pr-clan');
+        const cbEl=document.getElementById('pr-clan-badge');
+        const ctEl=document.getElementById('pr-clan-tag');
+        const cbUrl=p.clan_badge||p.clan?.badge||'';
+        if(cbUrl){ cbEl.src=cbUrl; cbEl.style.display=''; cbEl.onerror=function(){this.style.display='none';}; }
+        else{cbEl.style.display='none';}
+        ctEl.textContent=clanTag;
+        clanEl.style.display='inline-flex';
+    }
+
+    const sm={online:'s-on',idle:'s-id',dnd:'s-dnd',offline:'s-off'};
+    const sc=sm[p.status]||'s-off';
+    document.getElementById('status').className='hero-status '+sc;
+    document.getElementById('pr-dot').className='ic-dot '+sc;
+
+    const statusImgMap = {online:'online.png', idle:'idle.png', dnd:'dnd.png', offline:'offline.png'};
+    const statusImgFile = statusImgMap[p.status] || 'offline.png';
+    const heroStatusImg = document.getElementById('status-img');
+    const prDotImg = document.getElementById('pr-dot-img');
+    const imgUrl = '/visual/media/badges/' + statusImgFile;
+    heroStatusImg.src = imgUrl; heroStatusImg.style.display = 'block';
+    prDotImg.src = imgUrl; prDotImg.style.display = 'block';
+
+    const stM={online:'online',idle:'currently idle',dnd:'do not disturb',offline:'offline'};
+    document.getElementById('pr-state').textContent=stM[p.status]||'offline';
+
+    const bios=(CUSTOM_BIOS && CUSTOM_BIOS.length > 0) ? CUSTOM_BIOS : [' '];
+    let bi=0,bci=0,bdl=false;
+    const bel=document.getElementById('bio');
+    if(window.bioTimer) clearTimeout(window.bioTimer);
+    function tick(){
+        const t=bios[bi]||'';bel.textContent=bdl?t.substring(0,--bci):t.substring(0,++bci);
+        if(!bdl&&bci===t.length){bdl=true;window.bioTimer=setTimeout(tick,2400);return;}
+        if(bdl&&bci===0){bdl=false;bi=(bi+1)%bios.length;window.bioTimer=setTimeout(tick,500);return;}
+        window.bioTimer=setTimeout(tick,bdl?26:52);
+    }
+    tick();
+
+    const infoBadges=document.getElementById('discord-badges');
+    infoBadges.innerHTML='';
+    try{
+        const bRes=await fetch('/api/badges');
+        if(bRes.ok){
+            const bData=await bRes.json();
+            if(bData.success&&bData.badges?.length){
+                bData.badges.forEach(b=>{
+                    const w=document.createElement('div'); w.className='dbadge-wrap';
+                    w.innerHTML=`<img src="${b.icon}" class="dbadge"><div class="dbadge-tip">${b.label}</div>`;
+                    infoBadges.appendChild(w);
+                });
+            }
+        }
+    }catch(e){}
+    
+    buildSocials(CUSTOM_SOCIALS);
+}
+
+function checkAboutRow(){
+    const row=document.getElementById('about-row');
+    const cards=row.querySelectorAll('.info-card');
+    let visible=0;
+    cards.forEach(c=>{if(c.style.display!=='none')visible++;});
+    if(visible===1)row.classList.add('solo');else row.classList.remove('solo');
+}
+
+// OVERLAY DISMISS
+const overlay=document.getElementById('overlay');
+let apiReady=false;
+function dismissOverlay(){
+    if(!apiReady)return;
+    overlay.classList.add('hidden');
+    tryPlay();
+    loadNoiseEffect();
+    loadRainEffect();
+}
+
+// EFFECTS
+function loadNoiseEffect(){
+    const n=document.createElement('div');
+    n.className='noise-overlay';
+    document.body.appendChild(n);
+}
+function loadRainEffect(){
+    const c=document.getElementById('cc');
+    const ctx=c.getContext('2d');
+    let w=c.width=innerWidth, h=c.height=innerHeight;
+    const rain=[];
+    for(let i=0;i<100;i++)rain.push({x:Math.random()*w,y:Math.random()*h,l:Math.random()*20,v:Math.random()*5+5});
+    function draw(){
+        ctx.clearRect(0,0,w,h);
+        ctx.strokeStyle='rgba(255,255,255,0.1)';
+        ctx.lineWidth=1;
+        rain.forEach(p=>{
+            ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x,p.y+p.l);ctx.stroke();
+            p.y+=p.v;if(p.y>h){p.y=-p.l;p.x=Math.random()*w;}
+        });
+        requestAnimationFrame(draw);
+    }
+    draw();
+}
+
+// INIT
+fetchPresence();
+    </script>
+</body>
+</html>
